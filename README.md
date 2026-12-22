@@ -1,2 +1,64 @@
-# zoo-elephant-goldfish
-A context management model for AI workspaces: Zoo, Elephant, Goldfish
+# Zoo-Elephant-Goldfish
+
+A way to organise what your AI assistant remembers. It is for anyone who works with AI across several topics: engineers, product and project managers, team leads and others.
+
+Re-explaining everything in each chat wastes time. Loading everything into every chat buries what matters. Zoo-Elephant-Goldfish (ZEG) sorts context by **how widely it applies and how long it is kept**, so the AI loads only what the current work needs.
+
+## The model
+
+| Level | Scope | What it holds | Engineer example | Manager example |
+|---|---|---|---|---|
+| 🦓 **Zoo** | The whole workspace | Rules, agents, skills, instructions, docs and tooling reused across topics | Workspace `AGENTS.md`, shared skills | Team-wide rules, shared templates |
+| 🐘 **Elephant** | One topic, remembered | Goals, owners, stakeholders, deliverables and rules for that topic | A repository | An initiative |
+| 🐠 **Goldfish** | One session, forgotten | The request in the chat; nothing saved to disk | A pull request | A task |
+
+Working in a repository? The AI reads the Zoo, then that repository's Elephant. Your pull request is the Goldfish: when it is done, you keep what is worth keeping and let the rest go.
+
+## Where does something go?
+
+- Needed once: **Goldfish**. Leave it in the chat.
+- Repeats within a topic: **Elephant**.
+- Repeats across topics: **Zoo**.
+
+Before closing a session, move anything worth keeping up to the Elephant or the Zoo.
+
+## Principles
+
+- **Generic.** You name your own topics and sessions. There are no profession presets.
+- **Influential, not prescriptive.** Skills explain and propose. They change files only after you agree.
+- **Vendor-neutral.** `AGENTS.md` is the main Zoo file, and skills use the open `SKILL.md` format.
+- **The Goldfish leaves nothing on disk.** Forgetting is deliberate.
+
+## Skills
+
+None of these is written yet.
+
+| Skill | What it will do |
+|---|---|
+| `zeg-scaffold` | Set up a workspace, reusing instruction files you already have |
+| `zeg-add-topic` | Add one Elephant to an existing Zoo |
+| `zeg-sustain` | Place new context at the right level as the workspace grows |
+| `zeg-audit` | Report a bloated Zoo, stale Elephants and duplicated rules |
+| `zeg-close-session` | Propose what to keep from a session, and let the rest go |
+
+## Install
+
+Each skill will be a folder, `skills/<name>/`, holding a `SKILL.md` file. To use one:
+
+- **If your agent supports skills:** copy the folder into the location it reads skills from.
+- **If it only reads `AGENTS.md`:** copy the folder into your workspace and add a line to `AGENTS.md` telling the agent when to read that `SKILL.md`.
+
+## How ZEG differs from EGM
+
+ZEG is inspired by Google's Elephant-Goldfish Model (EGM): see [egm.dev](https://egm.dev) and [its repository](https://github.com/google/elephant-goldfish-model).
+
+The two answer different questions:
+
+- **EGM splits roles.** An elephant with full context drafts, and goldfish with none review.
+- **ZEG splits scope.** It decides how long, and how widely, each piece of context is kept.
+
+ZEG does not extend EGM and shares no code with it. It is an independent project: not a Google product, and not endorsed or supported by Google.
+
+## Licence
+
+[Apache 2.0](LICENSE). See [NOTICE](NOTICE).
