@@ -31,19 +31,19 @@ Before closing a session, move anything worth keeping up to the Elephant or the 
 
 ## Skills
 
-None of these is written yet.
+These are first versions and have not been tried yet.
 
-| Skill | What it will do |
+| Skill | What it does |
 |---|---|
-| `zeg-scaffold` | Set up a workspace, reusing instruction files you already have |
-| `zeg-add-topic` | Add one Elephant to an existing Zoo |
-| `zeg-sustain` | Place new context at the right level as the workspace grows |
-| `zeg-audit` | Report a bloated Zoo, stale Elephants and duplicated rules |
-| `zeg-close-session` | Propose what to keep from a session, and let the rest go |
+| [`zeg-scaffold`](skills/zeg-scaffold/SKILL.md) | Set up a workspace, reusing instruction files you already have |
+| [`zeg-add-topic`](skills/zeg-add-topic/SKILL.md) | Add one Elephant to an existing Zoo |
+| [`zeg-sustain`](skills/zeg-sustain/SKILL.md) | Place new context at the right level as the workspace grows |
+| [`zeg-audit`](skills/zeg-audit/SKILL.md) | Report a bloated Zoo, stale Elephants and duplicated rules |
+| [`zeg-close-session`](skills/zeg-close-session/SKILL.md) | Propose what to keep from a session, and let the rest go |
 
 ## Install
 
-Each skill will be a folder, `skills/<name>/`, holding a `SKILL.md` file. To use one:
+Each skill is a folder, `skills/<name>/`, holding a `SKILL.md` file. To use one:
 
 - **If your agent supports skills:** copy the folder into the location it reads skills from.
 - **If it only reads `AGENTS.md`:** copy the folder into your workspace and add a line to `AGENTS.md` telling the agent when to read that `SKILL.md`.
