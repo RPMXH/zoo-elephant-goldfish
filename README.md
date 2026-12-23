@@ -4,6 +4,16 @@ A way to organise what your AI assistant remembers. It is for anyone who works w
 
 Re-explaining everything in each chat wastes time. Loading everything into every chat buries what matters. Zoo-Elephant-Goldfish (ZEG) sorts context by **how widely it applies and how long it is kept**, so the AI loads only what the current work needs.
 
+## Built on progressive disclosure
+
+The logic behind the model and its skills is **progressive disclosure**: show the AI context when the work needs it, not all at once.
+
+1. **Start broad.** The agent reads the workspace pair, which applies to everything and says where topics live.
+2. **Open one topic.** It then reads the files of the topic in hand, and leaves the other topics alone.
+3. **Add the session.** Your request brings the rest, and it is not saved.
+
+Each level stays small because detail lives one step further in. When choosing where something goes, put it at the narrowest level that still reaches everyone who needs it.
+
 ## The model
 
 | Level | Scope | What it covers | Engineer example | Manager example |
