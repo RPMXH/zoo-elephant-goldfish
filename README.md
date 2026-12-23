@@ -69,7 +69,7 @@ Before closing a session, move anything worth keeping up to the Elephant or the 
 
 ## Skills
 
-These are first versions and have not been tried yet.
+These are first versions, each tried once ([results](docs/trials.md)).
 
 | Skill | What it does |
 |---|---|
