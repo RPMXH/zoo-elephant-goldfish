@@ -38,7 +38,8 @@ Before closing a session, move anything worth keeping up to the Elephant or the 
 ## Principles
 
 - **Generic.** You name your own topics and sessions. There are no profession presets.
-- **Influential, not prescriptive.** Skills explain and propose. They change files only after you agree.
+- **Structure is required, content is yours.** The workspace and every topic have both files. Skills explain and propose, change files only after you agree, and report a file you decline.
+- **The model stays out of your files.** They say workspace, topic and session, not Zoo, Elephant or Goldfish.
 - **Vendor-neutral.** Instructions live in `AGENTS.md`, facts in `README.md`, and skills use the open `SKILL.md` format.
 - **The Goldfish leaves nothing on disk.** Forgetting is deliberate.
 
