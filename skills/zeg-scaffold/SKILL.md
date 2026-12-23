@@ -16,11 +16,18 @@ Each level that has files has two:
 - `AGENTS.md`: **instructions**, how the agent must behave at that level.
 - `README.md`: **facts**, the context of that level and how it is organised.
 
+## Required structure
+
+- The workspace and every topic each have both `AGENTS.md` and `README.md`. Folder names, locations and headings are the user's choice.
+- If one of the pair has nothing to hold yet, propose a short file: a title and one line saying what belongs there.
+- If the user declines one file, write the other if accepted, and report the gap.
+- Files you create or edit never say "Zoo", "Elephant" or "Goldfish". Write "workspace", "topic" and "session".
+
 ## Ground rules
 
-- Propose, then wait. Create or change a file only after the user agrees to that file.
+- Propose, then wait. Create or change a file only after the user agrees to that file. The structure is required; the content is the user's.
 - Never overwrite an existing file.
-- Use the user's own words and folder names. Do not impose a structure or a profession.
+- Use the user's own words and folder names. Do not impose a profession.
 
 ## Steps
 
@@ -36,7 +43,8 @@ Each level that has files has two:
    - The workspace `README.md`: who the workspace belongs to, where topics live and what they are.
    - For each topic, an `AGENTS.md`: how to behave on that topic.
    - For each topic, a `README.md`: goal, owners, stakeholders, deliverables.
-   - Leave unknowns out; do not invent them. Do not create an empty file.
+   - Leave unknowns out; do not invent them.
+   - If any `zeg-` skills are installed in the workspace, a short list in the workspace `AGENTS.md` saying when to use each. Name only installed skills, and nowhere else.
 4. **Handle existing files.** For each line, show the level (Zoo or Elephant) and the file (`AGENTS.md` or `README.md`) you propose. Merge only what the user accepts, and keep the rest where it is. If the user's tool reads a file other than `AGENTS.md`, propose a short file beside each `AGENTS.md` pointing to it.
 5. **Write** only the accepted files and edits.
-6. **Report** what was written and what was left unchanged.
+6. **Report** what was written, what was left unchanged, and any missing file.

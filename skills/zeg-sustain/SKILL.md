@@ -24,6 +24,13 @@ Answer two questions.
 
 A sentence that holds both is split, one part to each file.
 
+## Required structure
+
+- The workspace and every topic each have both `AGENTS.md` and `README.md`. Folder names, locations and headings are the user's choice.
+- If one of the pair has nothing to hold yet, propose a short file: a title and one line saying what belongs there.
+- If the user declines one file, write the other if accepted, and report the gap.
+- Files you create or edit never say "Zoo", "Elephant" or "Goldfish". Write "workspace", "topic" and "session".
+
 ## Ground rules
 
 - Explain, propose, then wait. Write only after the user agrees.
@@ -37,4 +44,4 @@ A sentence that holds both is split, one part to each file.
 3. Say which level and file fit and why, and show the exact text.
 4. **Promotion:** if the same instruction or fact appears in two or more topics, suggest moving it to the workspace file of the same name. Search the other topics' `AGENTS.md` and `README.md` to check.
 5. **Demotion:** if a workspace instruction or fact matters to only one topic, suggest moving it to that topic's file of the same name.
-6. Apply only what the user accepts.
+6. Apply only what the user accepts. If the workspace or topic is missing either file of the pair, propose it too, and report any gap that remains.
