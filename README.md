@@ -6,44 +6,58 @@ Re-explaining everything in each chat wastes time. Loading everything into every
 
 ## The model
 
-| Level | Scope | What it holds | Engineer example | Manager example |
+| Level | Scope | What it covers | Engineer example | Manager example |
 |---|---|---|---|---|
-| 🦓 **Zoo** | The whole workspace | Rules, agents, skills, instructions, docs and tooling reused across topics | Workspace `AGENTS.md`, shared skills | Team-wide rules, shared templates |
-| 🐘 **Elephant** | One topic, remembered | Goals, owners, stakeholders, deliverables and rules for that topic | A repository | An initiative |
+| 🦓 **Zoo** | The whole workspace | Instructions, facts, agents, skills, docs and tooling reused across topics | Workspace `AGENTS.md` and `README.md`, shared skills | Team-wide rules, shared templates |
+| 🐘 **Elephant** | One topic, remembered | Instructions and facts for that topic: goals, owners, stakeholders, deliverables | A repository | An initiative |
 | 🐠 **Goldfish** | One session, forgotten | The request in the chat; nothing saved to disk | A pull request | A task |
 
 Working in a repository? The AI reads the Zoo, then that repository's Elephant. Your pull request is the Goldfish: when it is done, you keep what is worth keeping and let the rest go.
 
+## Two files at each level
+
+The workspace and every topic each have the same pair:
+
+| File | Holds | Workspace example | Topic example |
+|---|---|---|---|
+| `AGENTS.md` | **Instructions:** how the agent must behave at this level | "Be clear, succinct and unambiguous." | "Tailor each deliverable to each stakeholder." |
+| `README.md` | **Facts:** the context of this level and how it is organised | "This workspace belongs to Robin Vale." | "The stakeholders are Sam and Alex Reed, who are brothers." |
+
 ## Where does something go?
+
+First pick the level:
 
 - Needed once: **Goldfish**. Leave it in the chat.
 - Repeats within a topic: **Elephant**.
 - Repeats across topics: **Zoo**.
+
+Then pick the file: `AGENTS.md` for how to behave, `README.md` for what is true.
 
 Before closing a session, move anything worth keeping up to the Elephant or the Zoo.
 
 ## Principles
 
 - **Generic.** You name your own topics and sessions. There are no profession presets.
-- **Influential, not prescriptive.** Skills explain and propose. They change files only after you agree.
-- **Vendor-neutral.** `AGENTS.md` is the main Zoo file, and skills use the open `SKILL.md` format.
+- **Structure is required, content is yours.** The workspace and every topic have both files. Skills explain and propose, change files only after you agree, and report a file you decline.
+- **The model stays out of your files.** They say workspace, topic and session, not Zoo, Elephant or Goldfish.
+- **Vendor-neutral.** Instructions live in `AGENTS.md`, facts in `README.md`, and skills use the open `SKILL.md` format.
 - **The Goldfish leaves nothing on disk.** Forgetting is deliberate.
 
 ## Skills
 
-None of these is written yet.
+These are first versions and have not been tried yet.
 
-| Skill | What it will do |
+| Skill | What it does |
 |---|---|
-| `zeg-scaffold` | Set up a workspace, reusing instruction files you already have |
-| `zeg-add-topic` | Add one Elephant to an existing Zoo |
-| `zeg-sustain` | Place new context at the right level as the workspace grows |
-| `zeg-audit` | Report a bloated Zoo, stale Elephants and duplicated rules |
-| `zeg-close-session` | Propose what to keep from a session, and let the rest go |
+| [`zeg-scaffold`](skills/zeg-scaffold/SKILL.md) | Set up a workspace, reusing instruction files you already have |
+| [`zeg-add-topic`](skills/zeg-add-topic/SKILL.md) | Add one Elephant to an existing Zoo |
+| [`zeg-sustain`](skills/zeg-sustain/SKILL.md) | Place new context at the right level as the workspace grows |
+| [`zeg-audit`](skills/zeg-audit/SKILL.md) | Report a bloated Zoo, stale Elephants, and misplaced or duplicated content |
+| [`zeg-close-session`](skills/zeg-close-session/SKILL.md) | Propose what to keep from a session, and let the rest go |
 
 ## Install
 
-Each skill will be a folder, `skills/<name>/`, holding a `SKILL.md` file. To use one:
+Each skill is a folder, `skills/<name>/`, holding a `SKILL.md` file. To use one:
 
 - **If your agent supports skills:** copy the folder into the location it reads skills from.
 - **If it only reads `AGENTS.md`:** copy the folder into your workspace and add a line to `AGENTS.md` telling the agent when to read that `SKILL.md`.
