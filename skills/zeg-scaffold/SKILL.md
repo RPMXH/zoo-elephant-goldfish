@@ -7,9 +7,14 @@ description: Set up a Zoo-Elephant-Goldfish workspace, in an empty folder or aro
 
 Three levels of context:
 
-- **Zoo:** rules and resources shared by every topic. Lives in the workspace `AGENTS.md`.
-- **Elephant:** one topic that is remembered. Lives in that topic's `README.md`.
+- **Zoo:** instructions, facts and resources shared by every topic. Lives in the workspace folder.
+- **Elephant:** one topic that is remembered. Lives in that topic's folder.
 - **Goldfish:** one session. Lives only in the chat; never save it to a file.
+
+Each level that has files has two:
+
+- `AGENTS.md`: **instructions**, how the agent must behave at that level.
+- `README.md`: **facts**, the context of that level and how it is organised.
 
 ## Ground rules
 
@@ -19,15 +24,19 @@ Three levels of context:
 
 ## Steps
 
-1. **Look first.** List the folder. Read any `AGENTS.md`, `CLAUDE.md`, `.github/copilot-instructions.md` and top-level READMEs.
+1. **Look first.** List the folder. Read any `AGENTS.md`, `CLAUDE.md`, `.github/copilot-instructions.md` and the `README.md` of the workspace and of each folder that may be a topic.
 2. **Ask, one question at a time**, skipping what the files already answer:
    - What is a topic for you? For example, a repository or an initiative.
    - What is a session? For example, a pull request or a task.
    - Which topics are active now?
-   - Which rules apply to all of them?
+   - How should the agent behave everywhere, and in particular topics?
+   - What facts hold everywhere, such as who the workspace belongs to?
 3. **Propose** before writing:
-   - The Zoo `AGENTS.md`: shared rules, where topics live, and the instruction to read a topic's README before working on it.
-   - One `README.md` per topic: goal, owners, stakeholders, deliverables, topic rules. Leave unknowns out; do not invent them.
-4. **Handle existing files.** Show which lines you would treat as Zoo and which as Elephant. Merge only what the user accepts, and keep the rest where it is. If the user's tool reads a file other than `AGENTS.md`, propose a short line there pointing to it.
+   - The workspace `AGENTS.md`: behaviour that applies everywhere, including to read a topic's `AGENTS.md` and `README.md` before working on it.
+   - The workspace `README.md`: who the workspace belongs to, where topics live and what they are.
+   - For each topic, an `AGENTS.md`: how to behave on that topic.
+   - For each topic, a `README.md`: goal, owners, stakeholders, deliverables.
+   - Leave unknowns out; do not invent them. Do not create an empty file.
+4. **Handle existing files.** For each line, show the level (Zoo or Elephant) and the file (`AGENTS.md` or `README.md`) you propose. Merge only what the user accepts, and keep the rest where it is. If the user's tool reads a file other than `AGENTS.md`, propose a short file beside each `AGENTS.md` pointing to it.
 5. **Write** only the accepted files and edits.
 6. **Report** what was written and what was left unchanged.
