@@ -25,6 +25,22 @@ Each level that has files has two:
 - Create or change only the new topic's `AGENTS.md` and `README.md` and, if the user agrees, one link in the workspace `README.md`. Never edit other topics.
 - Never overwrite an existing file.
 
+## File trees
+
+Show the user's own workspace as a tree when you propose and again when you report. Show only folders, `AGENTS.md` and `README.md`, and mark each file **new**, **edit**, **unchanged** or **missing**. This example is an illustration: use the user's real folder names and layout.
+
+```text
+my-workspace/
+├── AGENTS.md          unchanged
+├── README.md          edit
+├── vulnerabilities-mitigation/
+│   ├── AGENTS.md      unchanged
+│   └── README.md      unchanged
+└── framework-measurement/     (the new topic)
+    ├── AGENTS.md      new
+    └── README.md      new
+```
+
 ## Steps
 
 1. Read the workspace `AGENTS.md` and `README.md` to learn how to behave, where topics live and how they are named. If there is none, say so and offer `zeg-scaffold`.

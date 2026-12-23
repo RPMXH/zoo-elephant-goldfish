@@ -29,6 +29,22 @@ Each level that has files has two:
 - Never overwrite an existing file.
 - Use the user's own words and folder names. Do not impose a profession.
 
+## File trees
+
+Show the user's own workspace as a tree when you propose and again when you report. Show only folders, `AGENTS.md` and `README.md`, and mark each file **new**, **edit**, **unchanged** or **missing**. This example is an illustration: use the user's real folder names and layout.
+
+```text
+my-workspace/
+├── AGENTS.md          new
+├── README.md          edit
+├── vulnerabilities-mitigation/
+│   ├── AGENTS.md      new
+│   └── README.md      new
+└── framework-measurement/
+    ├── AGENTS.md      missing
+    └── README.md      unchanged
+```
+
 ## Steps
 
 1. **Look first.** List the folder. Read any `AGENTS.md`, `CLAUDE.md`, `.github/copilot-instructions.md` and the `README.md` of the workspace and of each folder that may be a topic.
