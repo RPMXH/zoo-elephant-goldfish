@@ -22,6 +22,22 @@ Each level that has files has two:
 - Report and suggest. Make no edits, moves or deletions unless the user agrees to that specific finding.
 - Base each finding on something you read. If you cannot tell, ask instead of guessing.
 
+## File trees
+
+Show the user's own workspace as a tree at the top of the report. Show only folders, `AGENTS.md` and `README.md`, and mark each file **new**, **edit**, **unchanged** or **missing**. This example is an illustration: use the user's real folder names and layout.
+
+```text
+my-workspace/
+├── AGENTS.md          unchanged
+├── README.md          edit
+├── vulnerabilities-mitigation/
+│   ├── AGENTS.md      edit
+│   └── README.md      unchanged
+└── framework-measurement/
+    ├── AGENTS.md      missing
+    └── README.md      unchanged
+```
+
 ## Steps
 
 1. Read the workspace `AGENTS.md` and `README.md`, the files they point to, and every topic's `AGENTS.md` and `README.md`.
