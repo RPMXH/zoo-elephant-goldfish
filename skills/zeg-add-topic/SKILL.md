@@ -7,16 +7,21 @@ description: Add one topic (an Elephant) to an existing Zoo-Elephant-Goldfish wo
 
 An Elephant is one topic that is remembered across sessions.
 
+Each level that has files has two:
+
+- `AGENTS.md`: **instructions**, how the agent must behave at that level.
+- `README.md`: **facts**, the context of that level and how it is organised.
+
 ## Ground rules
 
 - Propose, then wait. Write only after the user agrees.
-- Create or change only the new topic's README and, if the user agrees, one link in the Zoo file. Never edit other topics.
+- Create or change only the new topic's `AGENTS.md` and `README.md` and, if the user agrees, one link in the workspace `README.md`. Never edit other topics.
 - Never overwrite an existing file.
 
 ## Steps
 
-1. Read the Zoo `AGENTS.md` to learn where topics live and how they are named. If there is none, say so and offer `zeg-scaffold`.
+1. Read the workspace `AGENTS.md` and `README.md` to learn how to behave, where topics live and how they are named. If there is none, say so and offer `zeg-scaffold`.
 2. Check that the topic does not already exist. If something close does, ask whether this is the same topic.
-3. Ask, one question at a time: the goal, the owners and stakeholders, the deliverables, and any rules that apply only to this topic.
-4. Propose the topic `README.md`. Leave unknowns out. Do not repeat rules the Zoo already holds.
-5. After approval, write it. Then ask whether to link it from the Zoo file.
+3. Ask, one question at a time: the goal, the owners and stakeholders, the deliverables, and how the agent should behave on this topic.
+4. Propose the two files: facts in the topic `README.md`, instructions in the topic `AGENTS.md`. Leave unknowns out. Do not repeat what the workspace already holds, and do not create an empty file.
+5. After approval, write them. Then ask whether to link the topic from the workspace `README.md`.

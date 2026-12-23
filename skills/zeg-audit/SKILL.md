@@ -1,9 +1,14 @@
 ---
 name: zeg-audit
-description: Report drift in a Zoo-Elephant-Goldfish workspace, such as a bloated Zoo, stale topics, duplicated rules and saved session notes. Use when the user asks for a health check or cleanup of their workspace context.
+description: Report drift in a Zoo-Elephant-Goldfish workspace, such as a bloated Zoo, stale topics, misplaced or duplicated content and saved session notes. Use when the user asks for a health check or cleanup of their workspace context.
 ---
 
 # Audit the workspace
+
+Each level that has files has two:
+
+- `AGENTS.md`: **instructions**, how the agent must behave at that level.
+- `README.md`: **facts**, the context of that level and how it is organised.
 
 ## Ground rules
 
@@ -12,12 +17,14 @@ description: Report drift in a Zoo-Elephant-Goldfish workspace, such as a bloate
 
 ## Steps
 
-1. Read the Zoo file, the files it points to, and every topic README.
+1. Read the workspace `AGENTS.md` and `README.md`, the files they point to, and every topic's `AGENTS.md` and `README.md`.
 2. Look for:
-   - **Bloated Zoo:** rules that serve one topic, or so much text that the shared rules are hard to find.
+   - **Bloated Zoo:** content that serves one topic, or so much text that the shared content is hard to find.
+   - **Wrong file:** a fact in an `AGENTS.md`, or an instruction in a `README.md`.
+   - **Missing file:** content at a level with nowhere right to go.
    - **Stale Elephant:** finished or abandoned goals, past dates, references to things that are gone. An old file alone is not stale.
-   - **Duplicates:** the same rule in two or more places.
-   - **Conflicts:** rules that contradict each other.
+   - **Duplicates:** the same instruction or fact in two or more places.
+   - **Conflicts:** instructions or facts that contradict each other.
    - **Saved Goldfish:** notes about a single session kept as files.
 3. Report each finding with the file, what you saw and **one** suggested move. Put conflicts first.
 4. If there is nothing to report, say so and list what you read.
