@@ -16,13 +16,27 @@ Each level stays small because detail lives one step further in. When choosing w
 
 ## The model
 
-| Level | Scope | What it covers | Engineer example | Manager example |
-|---|---|---|---|---|
-| 🦓 **Zoo** | The whole workspace | Instructions, facts, agents, skills, docs and tooling reused across topics | Workspace `AGENTS.md` and `README.md`, shared skills | Team-wide rules, shared templates |
-| 🐘 **Elephant** | One topic, remembered | Instructions and facts for that topic: goals, owners, stakeholders, deliverables | A repository | An initiative |
-| 🐠 **Goldfish** | One session, forgotten | The request in the chat; nothing saved to disk | A pull request | A task |
+| Level | Scope | What it covers |
+|---|---|---|
+| 🦓 **Zoo** | The whole workspace | Instructions, facts, agents, skills, docs and tooling reused across topics |
+| 🐘 **Elephant** | One topic, remembered | Instructions and facts for that topic: goals, owners, stakeholders, deliverables |
+| 🐠 **Goldfish** | One session, forgotten | The request in the chat; nothing saved to disk |
 
-Working in a repository? The AI reads the Zoo, then that repository's Elephant. Your pull request is the Goldfish: when it is done, you keep what is worth keeping and let the rest go.
+### For engineers
+
+A topic is a repository and a session is a pull request.
+
+- 🦓 **Zoo:** your workspace folder, with the coding standards and skills every repository shares.
+- 🐘 **Elephant:** a repository, such as `vulnerabilities-mitigation`, with how to build and test it and who owns it.
+- 🐠 **Goldfish:** the pull request that upgrades one dependency. The AI reads the Zoo, then this Elephant. When the pull request is done, you keep what is worth keeping and let the rest go.
+
+### For non-engineers
+
+A topic is an initiative and a session is a task.
+
+- 🦓 **Zoo:** your workspace folder, with the team's writing style and report templates.
+- 🐘 **Elephant:** an initiative, such as `framework-measurement`, with its goals, stakeholders and deliverables.
+- 🐠 **Goldfish:** the task of drafting this month's status update. The AI reads the Zoo, then this Elephant. When the update is sent, you keep any decision or change of plan and let the rest go.
 
 ## Two files at each level
 
