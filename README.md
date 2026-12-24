@@ -69,8 +69,6 @@ Before closing a session, move anything worth keeping up to the Elephant or the 
 
 ## Skills
 
-These are first versions. See the [automated checks](docs/trials.md) they have passed.
-
 | Skill | What it does |
 |---|---|
 | [`zeg-scaffold`](skills/zeg-scaffold/SKILL.md) | Set up a workspace, reusing instruction files you already have |
