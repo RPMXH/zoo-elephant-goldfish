@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" width="640" height="210" alt="Zoo-Elephant-Goldfish: organise what your AI remembers">
+</p>
+
 # Zoo-Elephant-Goldfish
 
 A way to organise what your AI assistant remembers. It is for anyone who works with AI across several topics: engineers, product and project managers, team leads and others.
@@ -94,6 +98,8 @@ The two answer different questions:
 - **ZEG splits scope.** It decides how long, and how widely, each piece of context is kept.
 
 ZEG does not extend EGM and shares no code with it. It is an independent project: not a Google product, and not endorsed or supported by Google.
+
+The ZEG artwork is drawn from scratch as a nod to the EGM logo: an elephant and a goldfish, here standing on the Zoo. It is not Google's logo and implies no endorsement.
 
 ## Licence
 
