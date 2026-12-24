@@ -104,3 +104,5 @@ The ZEG artwork is drawn from scratch as a nod to the EGM logo: an elephant and 
 ## Licence
 
 [Apache 2.0](LICENSE). See [NOTICE](NOTICE).
+
+The only official source is [github.com/RPMXH/zoo-elephant-goldfish](https://github.com/RPMXH/zoo-elephant-goldfish). Copies elsewhere are not maintained or checked here, so install the skills from this repository. To report a problem or suggest a change, [open an issue](https://github.com/RPMXH/zoo-elephant-goldfish/issues).
