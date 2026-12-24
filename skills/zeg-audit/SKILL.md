@@ -15,6 +15,7 @@ Each level that has files has two:
 - The workspace and every topic each have both `AGENTS.md` and `README.md`. Folder names, locations and headings are the user's choice.
 - If one of the pair has nothing to hold yet, propose a short file: a title and one line saying what belongs there.
 - If the user declines one file, write the other if accepted, and report the gap.
+- If the user's tool needs a pointer file to read `AGENTS.md` (such as `CLAUDE.md`), every `AGENTS.md` has one beside it. Propose it together with any new `AGENTS.md`.
 - Files you create or edit never say "Zoo", "Elephant" or "Goldfish". Write "workspace", "topic" and "session".
 
 ## Ground rules
@@ -49,6 +50,7 @@ my-workspace/
    - **Duplicates:** the same instruction or fact in two or more places.
    - **Conflicts:** instructions or facts that contradict each other.
    - **Saved session notes:** notes about a single session kept as files.
+   - **Missing pointer:** an `AGENTS.md` without the pointer file that other folders in the workspace have.
    - **Skill mentions:** a file names a skill that is not installed, or the skill list is anywhere but the workspace `AGENTS.md`.
 3. Report each finding with the file, what you saw and **one** suggested move. Put conflicts first.
 4. If there is nothing to report, say so and list what you read.

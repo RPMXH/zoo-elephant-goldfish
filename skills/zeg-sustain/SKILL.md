@@ -29,6 +29,7 @@ A sentence that holds both is split, one part to each file.
 - The workspace and every topic each have both `AGENTS.md` and `README.md`. Folder names, locations and headings are the user's choice.
 - If one of the pair has nothing to hold yet, propose a short file: a title and one line saying what belongs there.
 - If the user declines one file, write the other if accepted, and report the gap.
+- If the user's tool needs a pointer file to read `AGENTS.md` (such as `CLAUDE.md`), every `AGENTS.md` has one beside it. Propose it together with any new `AGENTS.md`.
 - Files you create or edit never say "Zoo", "Elephant" or "Goldfish". Write "workspace", "topic" and "session".
 
 ## Ground rules
