@@ -14,9 +14,9 @@ First run `git fetch` here and in `rpmxh-pro`, then check what has been merged. 
 
 | Where | What | State |
 |---|---|---|
-| This repository, branch `docs/progressive-disclosure` | README, five skills, automated checks, this file | PR #3, open. Once merged, branch from `main` |
-| `rpmxh-pro`, branch `docs/zeg-backlog-cleanup` | `docs/backlogs/zoo-elephant-goldfish.md` with trial tasks ZEG-011 to ZEG-015 | Pushed, no PR |
-| `rpmxh-pro`, branch `feat/zeg-project-card` | Portfolio card on `/projects` | PR #102, draft until this repository is public. Its checklist still lists the skills as unmerged |
+| This repository, `main` | README, five skills, automated checks, this file | Merged (PR #3). Branch from `main` |
+| `rpmxh-pro`, branch `docs/zeg-backlog-cleanup` | `docs/backlogs/zoo-elephant-goldfish.md` with trial tasks ZEG-011 to ZEG-015 | [PR #108](https://github.com/RPMXH/rpmxh-pro/pull/108). Read the backlog from this branch until it is merged |
+| `rpmxh-pro`, `main` | Portfolio card on `/projects` | Merged (PR #102) while this repository is still private, so its link does not work for visitors |
 | `rpmxh-pro`, `resources/social-media/posts/wip/The Zoo-Elephant-Goldfish Model/` | LinkedIn post: hook and support notes only | On `main` |
 
 ## Trials (ZEG-011 to ZEG-015)
@@ -28,13 +28,12 @@ First run `git fetch` here and in `rpmxh-pro`, then check what has been merged. 
 
 ## After the trials
 
-1. Open the PR for the backlog cleanup in `rpmxh-pro`, if it is still unmerged.
+1. Merge PR #108 in `rpmxh-pro`, if it is still open.
 2. ZEG-007: no-copy and leak checks, with a written record in a PR here. This includes deciding whether this handoff file should be removed, as it stays in the git history either way.
-3. ZEG-001: make this repository public and confirm GitHub detects the licence.
+3. ZEG-001: make this repository public and confirm GitHub detects the licence. Until then the portfolio card links to a page visitors cannot open, so raise this early.
 4. ZEG-008: post image. I want to agree the design with you first.
 5. ZEG-009: write the post. Hook: "You're working in a zoo, and should be acting as a zookeeper, not a goldfish." The repository link goes in the first comment. I wanted it out in the week of 22 December, so ask me for the new date.
-6. Take PR #102 out of draft and merge it, only once this repository is public.
-7. ZEG-010: marketplace listings (optional).
+6. ZEG-010: marketplace listings (optional).
 
 ## How to work with me
 
