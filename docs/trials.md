@@ -1,7 +1,5 @@
 # Automated checks
 
-These are not the skill trials: hands-on trials by people are still to be done.
-
 One scripted run of each skill on 23 December 2026, with headless Claude Code, in a throwaway workspace with invented data. No other AI tool was tried.
 
 | Skill | What was tried | Result |
